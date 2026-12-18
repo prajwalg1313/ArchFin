@@ -1,0 +1,17 @@
+/* ArchFin v0.2 — minimal, non-destructive native player treatment. */
+.videoOsdBottom {
+  background: linear-gradient(0deg, rgba(11,13,17,.84), rgba(11,13,17,.32) 58%, transparent);
+}
+.videoOsdTop {
+  background: linear-gradient(180deg, rgba(11,13,17,.72), transparent);
+}
+.videoOsdBottom .mdl-slider-background-lower {
+  background: var(--af-cyan);
+}
+.videoOsdBottom .mdl-slider-thumb {
+  background: var(--af-text-primary);
+}
+.videoOsdBottom .emby-button,
+.videoOsdTop .emby-button {
+  color: var(--af-text-primary);
+}

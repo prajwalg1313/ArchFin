@@ -1,0 +1,117 @@
+/* ArchFin v0.2 — home hero.
+   CORE CANDIDATES below are not claimed as verified for Jellyfin 12.4.
+   CSS styles an existing banner; it does not create carousel content or controls. */
+
+/* Core Jellyfin Web candidate: homepage section spacing only. */
+.homeSectionsContainer {
+  padding-top: 0;
+}
+.homeSectionsContainer .verticalSection:first-child {
+  margin-top: 0;
+}
+
+/* Details/backdrop candidate styling is in 40-details.css.
+   Media Bar 3.0.2.0 selectors are intentionally NOT guessed here. */
+
+/*
+UNVERIFIED PLUGIN — Media Bar 3.0.2.0
+No plugin selectors are defined in this stylesheet until the live DOM is inspected.
+Use DevTools on the running Jellyfin home page:
+1. Inspect the actual hero root and record stable class names / data attributes.
+2. Identify artwork element, overlay/scrim, content wrapper, title, metadata,
+   overview, primary/secondary actions and pagination controls.
+3. Check whether the markup changes between desktop and mobile.
+4. Add narrowly scoped selectors only after confirming each element.
+5. Re-test after plugin updates.
+*/
+
+/* Reusable ArchFin treatment for a verified banner wrapper once mapped.
+   These are ArchFin-owned class hooks, not claims about Media Bar markup. */
+.af-banner {
+  position: relative;
+  min-height: var(--af-banner-height);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--af-bg);
+}
+.af-banner__art {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: var(--af-banner-art-opacity);
+}
+.af-banner__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg,
+      rgba(11,13,17,var(--af-banner-scrim-left)) 0%,
+      rgba(11,13,17,var(--af-banner-scrim-mid)) 43%,
+      rgba(11,13,17,.08) 100%),
+    linear-gradient(0deg,
+      rgba(11,13,17,var(--af-banner-scrim-bottom)) 0%,
+      rgba(11,13,17,.26) 38%,
+      transparent 100%);
+}
+.af-banner__content {
+  position: absolute;
+  left: var(--af-banner-content-x);
+  bottom: var(--af-banner-content-bottom);
+  width: var(--af-banner-content-width);
+  max-width: calc(100% - 2 * var(--af-page-gutter));
+}
+.af-banner__title {
+  color: #fff;
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  line-height: 1.02;
+  font-weight: 750;
+  letter-spacing: -.035em;
+  margin: 0 0 .55rem;
+}
+.af-banner__meta {
+  color: var(--af-silver);
+  font: 500 .76rem/1.4 var(--af-font-mono);
+  margin-bottom: .7rem;
+}
+.af-banner__overview {
+  color: rgba(232,237,242,.88);
+  max-width: 62ch;
+  line-height: 1.5;
+  font-size: .91rem;
+}
+.af-banner__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin-top: 1rem;
+}
+.af-banner__play {
+  color: var(--af-bg);
+  background: #fff;
+  border: 1px solid #fff;
+  border-radius: var(--af-radius-pill);
+  padding: .62rem 1.45rem;
+  font-weight: 700;
+}
+.af-banner__play:hover {
+  color: var(--af-bg);
+  background: var(--af-cyan);
+  border-color: var(--af-cyan);
+}
+.af-banner__details {
+  color: var(--af-text-primary);
+  background: rgba(19,22,29,.72);
+  border: 1px solid var(--af-border-strong);
+  border-radius: var(--af-radius-pill);
+  padding: .58rem 1.2rem;
+}
+.af-banner__details:hover {
+  color: var(--af-cyan);
+  border-color: var(--af-cyan-border);
+}

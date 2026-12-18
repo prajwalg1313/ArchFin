@@ -1,0 +1,54 @@
+/* ArchFin v0.2 — exact graphite / Omarchy-inspired design tokens.
+   Omarchy references inform colour and density only, never Jellyfin components. */
+:root {
+  --af-bg: #0b0d11;
+  --af-surface: #13161d;
+  --af-elevated: #191d26;
+  --af-surface-soft: #202633;
+  --af-border: rgba(203, 213, 225, 0.12);
+  --af-border-strong: rgba(203, 213, 225, 0.22);
+
+  --af-text-primary: #e8edf2;
+  --af-text-secondary: #94a3b8;
+  --af-silver: #cbd5e1;
+  --af-cyan: #7dd3fc;
+  --af-cyan-soft: rgba(125, 211, 252, 0.14);
+  --af-cyan-border: rgba(125, 211, 252, 0.42);
+  --af-lavender: #b8a9f0;
+  --af-lavender-soft: rgba(184, 169, 240, 0.14);
+
+  --af-font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --af-font-mono: "JetBrainsMono Nerd Font", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --af-radius-xs: 3px;
+  --af-radius-sm: 5px;
+  --af-radius-md: 7px;
+  --af-radius-lg: 10px;
+  --af-radius-pill: 999px;
+
+  --af-gap-2xs: 0.2rem;
+  --af-gap-xs: 0.35rem;
+  --af-gap-sm: 0.5rem;
+  --af-gap-md: 0.75rem;
+  --af-gap-lg: 1rem;
+  --af-gap-xl: 1.4rem;
+  --af-section-gap: 1.55rem;
+
+  --af-page-gutter: clamp(16px, 2.6vw, 42px);
+  --af-banner-height: clamp(390px, 62vh, 720px);
+  --af-banner-art-opacity: 1;
+  --af-banner-scrim-left: 0.91;
+  --af-banner-scrim-mid: 0.52;
+  --af-banner-scrim-bottom: 0.98;
+  --af-banner-content-width: min(590px, 48vw);
+  --af-banner-content-x: var(--af-page-gutter);
+  --af-banner-content-bottom: clamp(34px, 7vh, 86px);
+
+  --af-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --af-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --af-t-fast: 140ms;
+  --af-t-normal: 210ms;
+
+  /* Jellyfin theme variables are intentionally limited to accent aliases. */
+  --accent: var(--af-cyan);
+}

@@ -1,0 +1,75 @@
+/* ArchFin v0.2 — responsive layout and focus behaviour. */
+
+/* Wide desktop / TV */
+@media (min-width: 1600px) {
+  :root {
+    --af-page-gutter: clamp(36px, 3vw, 68px);
+    --af-banner-height: min(70vh, 820px);
+  }
+}
+/* Standard laptop */
+@media (min-width: 1025px) and (max-width: 1599px) {
+  :root {
+    --af-banner-height: clamp(420px, 62vh, 680px);
+    --af-banner-content-width: min(560px, 52vw);
+  }
+}
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  :root {
+    --af-page-gutter: 22px;
+    --af-banner-height: 470px;
+    --af-banner-content-width: min(520px, 68vw);
+    --af-banner-content-bottom: 34px;
+  }
+  .detailPagePrimaryContainer {
+    min-height: 440px;
+  }
+}
+/* Mobile; includes common Redmi Note 14 5G CSS viewport widths. */
+@media (max-width: 600px) {
+  :root {
+    --af-page-gutter: 14px;
+    --af-banner-height: 390px;
+    --af-banner-content-width: calc(100vw - 28px);
+    --af-banner-content-x: 14px;
+    --af-banner-content-bottom: 22px;
+  }
+  .skinHeader {
+    background: rgba(11,13,17,.94);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .detailPagePrimaryContainer {
+    min-height: 420px;
+    padding-inline: 14px;
+  }
+  .detailPagePrimaryContainer::before {
+    background:
+      linear-gradient(0deg, #0b0d11 0%, rgba(11,13,17,.78) 42%, rgba(11,13,17,.12) 100%),
+      linear-gradient(90deg, rgba(11,13,17,.42), transparent);
+  }
+  .detailPageContent { padding-inline: 14px; }
+  .mainDetailButtons { gap: .38rem; }
+  .overview { font-size: .84rem; }
+  .homeSectionsContainer .verticalSection { padding-inline: 14px; }
+  .itemsContainer.vertical-wrap { gap: .5rem; }
+}
+/* TV / remote focus */
+@media (min-width: 1200px) {
+  .emby-button:focus-visible,
+  .card:focus-visible .cardBox,
+  .navMenuOption:focus-visible,
+  .emby-tab-button:focus-visible {
+    outline: 3px solid var(--af-cyan);
+    outline-offset: 3px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

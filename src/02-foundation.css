@@ -1,0 +1,60 @@
+/* ArchFin v0.2 — global foundation */
+html, body, .skinBody {
+  background: var(--af-bg);
+  color: var(--af-text-primary);
+  font-family: var(--af-font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body {
+  scrollbar-color: rgba(148, 163, 184, .34) var(--af-bg);
+  scrollbar-width: thin;
+}
+::selection {
+  color: var(--af-bg);
+  background: var(--af-cyan);
+}
+:focus-visible {
+  outline: 2px solid var(--af-cyan);
+  outline-offset: 2px;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+.emby-input, .emby-select, .emby-textarea {
+  color: var(--af-text-primary);
+  background: var(--af-surface);
+  border: 1px solid var(--af-border);
+  border-radius: var(--af-radius-sm);
+}
+.emby-input:focus, .emby-select:focus, .emby-textarea:focus {
+  border-color: var(--af-cyan-border);
+  outline: none;
+  box-shadow: none;
+}
+.emby-button {
+  transition: color var(--af-t-fast) var(--af-ease),
+              background-color var(--af-t-fast) var(--af-ease),
+              border-color var(--af-t-fast) var(--af-ease);
+}
+.button-submit, .emby-button.button-submit {
+  color: var(--af-bg);
+  background: var(--af-cyan);
+  border-radius: var(--af-radius-pill);
+  font-weight: 650;
+}
+.paperList, .listItem {
+  border-color: var(--af-border);
+}
+.backgroundContainer {
+  background-color: var(--af-bg);
+}
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--af-bg); }
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, .3);
+  border-radius: var(--af-radius-pill);
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(125, 211, 252, .48); }

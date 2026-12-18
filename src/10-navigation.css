@@ -1,0 +1,61 @@
+/* ArchFin v0.2 — compact native navigation.
+   Candidate Jellyfin selectors; verify against the installed 12.4 DOM before release. */
+.skinHeader {
+  background: rgba(11, 13, 17, .76);
+  border-bottom: 1px solid var(--af-border);
+  min-height: 52px;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.skinHeader.semiTransparent {
+  background: linear-gradient(180deg, rgba(11,13,17,.86), rgba(11,13,17,.42));
+  border-bottom-color: transparent;
+}
+.headerTabs {
+  min-height: 42px;
+}
+.headerTabs .emby-tab-button {
+  color: var(--af-text-secondary);
+  font-size: .84rem;
+  font-weight: 500;
+  letter-spacing: .01em;
+  padding: .55rem .78rem .48rem;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+}
+.headerTabs .emby-tab-button:hover {
+  color: var(--af-text-primary);
+  background: transparent;
+}
+.headerTabs .emby-tab-button.emby-tab-button-active {
+  color: var(--af-cyan);
+  border-bottom-color: var(--af-cyan);
+  background: transparent;
+}
+.mainDrawer {
+  color: var(--af-text-primary);
+  background: var(--af-surface);
+  border-right: 1px solid var(--af-border);
+}
+.navMenuOption {
+  color: var(--af-text-secondary);
+  border-radius: var(--af-radius-sm);
+  margin: 2px 6px;
+  min-height: 38px;
+}
+.navMenuOption:hover,
+.navMenuOption-selected {
+  color: var(--af-cyan);
+  background: var(--af-cyan-soft);
+}
+.material-icons, .md-icon {
+  color: currentColor;
+  font-size: 1.22rem;
+}
+.headerButton, .paper-icon-button-light {
+  color: var(--af-text-secondary);
+}
+.headerButton:hover, .paper-icon-button-light:hover {
+  color: var(--af-cyan);
+  background: var(--af-cyan-soft);
+}

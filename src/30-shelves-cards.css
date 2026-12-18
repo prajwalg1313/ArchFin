@@ -1,0 +1,121 @@
+/* ArchFin v0.2 — dense shelves, cards and library layout.
+   Native selector candidates require live 12.4 DOM confirmation. */
+.homeSectionsContainer .verticalSection {
+  margin-block: 0 var(--af-section-gap);
+  padding-inline: var(--af-page-gutter);
+}
+.sectionTitleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--af-gap-sm);
+  margin: 0 0 .55rem;
+}
+.sectionTitle, .sectionTitleText {
+  color: var(--af-text-primary);
+  font-size: .98rem;
+  line-height: 1.25;
+  font-weight: 650;
+  letter-spacing: .005em;
+}
+.sectionTitleTextButton:hover { color: var(--af-cyan); }
+.emby-scroller .itemsContainer {
+  gap: .72rem;
+}
+.itemsContainer.vertical-wrap {
+  gap: .72rem;
+  padding: .35rem 0 1.1rem;
+}
+.cardBox {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--af-radius-sm);
+  overflow: hidden;
+  transition: transform var(--af-t-fast) var(--af-ease),
+              border-color var(--af-t-fast) var(--af-ease);
+}
+.card:hover .cardBox,
+.card:focus-within .cardBox {
+  transform: translateY(-2px);
+  border-color: var(--af-border-strong);
+}
+.cardScalable, .cardImageContainer {
+  overflow: hidden;
+  border-radius: var(--af-radius-sm);
+  background: var(--af-elevated);
+}
+.cardImageContainer {
+  box-shadow: none;
+}
+.cardFooter {
+  padding: .34rem .12rem .42rem;
+}
+.cardText-first {
+  color: var(--af-text-primary);
+  font-size: .79rem;
+  line-height: 1.25;
+  font-weight: 550;
+}
+.cardText-secondary {
+  color: var(--af-text-secondary);
+  font-family: var(--af-font-mono);
+  font-size: .67rem;
+  line-height: 1.25;
+}
+.cardOverlayContainer {
+  background: linear-gradient(0deg, rgba(11,13,17,.78), transparent 72%);
+}
+.itemProgressBar {
+  background: rgba(203,213,225,.18);
+  height: 4px;
+  border-radius: var(--af-radius-pill);
+}
+.itemProgressBarForeground {
+  background: var(--af-cyan);
+  border-radius: var(--af-radius-pill);
+}
+.playedIndicator {
+  background: var(--af-lavender);
+  color: var(--af-bg);
+}
+.countIndicator {
+  color: var(--af-cyan);
+  background: var(--af-elevated);
+  border: 1px solid var(--af-border);
+  border-radius: var(--af-radius-sm);
+  font: 600 .68rem/1.5 var(--af-font-mono);
+}
+.btnFilter, .btnSort, .btnSelectView {
+  color: var(--af-text-secondary);
+  background: var(--af-surface);
+  border: 1px solid var(--af-border);
+  border-radius: var(--af-radius-sm);
+}
+.btnFilter:hover, .btnSort:hover, .btnSelectView:hover {
+  color: var(--af-cyan);
+  border-color: var(--af-cyan-border);
+}
+
+/* Dense library poster rhythm; avoid forcing layout on non-grid views. */
+.itemsContainer.vertical-wrap .card {
+  margin: 0;
+}
+.itemsContainer.vertical-wrap .cardImageContainer {
+  aspect-ratio: 2 / 3;
+}
+.itemsContainer.vertical-wrap .cardImageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.alphaPicker {
+  background: rgba(19,22,29,.94);
+  border-left: 1px solid var(--af-border);
+}
+.alphaPickerButton {
+  color: var(--af-text-secondary);
+  font: .68rem/1.5 var(--af-font-mono);
+}
+.alphaPickerButton:hover, .alphaPickerButton-selected {
+  color: var(--af-cyan);
+}
